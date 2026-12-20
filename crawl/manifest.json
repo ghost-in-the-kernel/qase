@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "94e290b2814d17793e023c8463c064fba013c3ee",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-20T04:35:24.722Z",
+  "command": "suite-builder build qase.io",
+  "templates": "crawl/www.qase.io.templates.json",
+  "crawl": "crawl/www.qase.io.crawl.json",
+  "crawlFileSaved": "2026-12-20T04:35:21.577Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "fe70fc6cc720605e",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

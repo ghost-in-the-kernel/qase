@@ -1,0 +1,409 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/terms/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "TermsPage",
+      "patterns": [
+        "/terms/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/qase-cli/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "QaseCliPage",
+      "patterns": [
+        "/qase-cli/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/comparisons/*",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "ComparisonPage",
+      "patterns": [
+        "/comparisons/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/pricing/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/product/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "ProductPage",
+      "patterns": [
+        "/product/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/automated-test-management/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "AutomatedTestManagementPage",
+      "patterns": [
+        "/automated-test-management/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/integrations/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "IntegrationsPage",
+      "patterns": [
+        "/integrations/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/integrations/*",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "IntegrationPage",
+      "patterns": [
+        "/integrations/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/solutions/financial-services/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "SolutionsFinancialServicesPage",
+      "patterns": [
+        "/solutions/financial-services/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/admin-and-security/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "AdminAndSecurityPage",
+      "patterns": [
+        "/admin-and-security/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/requirements-traceability-matrix/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "RequirementsTraceabilityMatrixPage",
+      "patterns": [
+        "/requirements-traceability-matrix/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/mcp-model-context-protocol/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "McpModelContextProtocolPage",
+      "patterns": [
+        "/mcp-model-context-protocol/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/ai-qa-skills/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "AiQaSkillsPage",
+      "patterns": [
+        "/ai-qa-skills/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/lp/economics-of-testing/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "LpEconomicsOfTestingPage",
+      "patterns": [
+        "/lp/economics-of-testing/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/qase-api/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "QaseApiPage",
+      "patterns": [
+        "/qase-api/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/test-framework-reporters/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "TestFrameworkReportersPage",
+      "patterns": [
+        "/test-framework-reporters/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/ai-code-verification/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "AiCodeVerificationPage",
+      "patterns": [
+        "/ai-code-verification/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/solutions/software-development-firms/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "SolutionsSoftwareDevelopmentFirmsPage",
+      "patterns": [
+        "/solutions/software-development-firms/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/enterprise/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "EnterprisePage",
+      "patterns": [
+        "/enterprise/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/comparisons/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "ComparisonsPage",
+      "patterns": [
+        "/comparisons/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/blog/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/newsletter/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "NewsletterPage",
+      "patterns": [
+        "/newsletter/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/get-demo/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "GetDemoPage",
+      "patterns": [
+        "/get-demo/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/ai-software-testing/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "AiSoftwareTestingPage",
+      "patterns": [
+        "/ai-software-testing/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/privacy/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "PrivacyPage",
+      "patterns": [
+        "/privacy/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/solutions/regulated-industries/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "SolutionsRegulatedIndustriesPage",
+      "patterns": [
+        "/solutions/regulated-industries/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/lp/qase-perspectives-on-ai-in-testing/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "LpQasePerspectivesPage",
+      "patterns": [
+        "/lp/qase-perspectives-on-ai-in-testing/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/product/test-intelligence/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "ProductTestIntelligencePage",
+      "patterns": [
+        "/product/test-intelligence/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    },
+    {
+      "id": "type:/newsletter/december-2026/",
+      "kind": "page-type",
+      "introducedAt": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53",
+      "cls": "NewsletterDecemberPage",
+      "patterns": [
+        "/newsletter/december-2026/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "fe70fc6cc720605e8f8df161d7b9f048fc20986633154e61722079102b481d53"
+      }
+    }
+  ]
+}

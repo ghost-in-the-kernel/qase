@@ -1,0 +1,4189 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://qase.io/",
+  "origin": "https://www.qase.io",
+  "pagesRead": 67,
+  "menu": [
+    {
+      "to": "https://www.qase.io/pricing/",
+      "href": "/pricing/",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://www.qase.io/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://www.qase.io/product/",
+      "href": "/product/",
+      "text": "Test Management Platform",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "product"
+    },
+    {
+      "to": "https://www.qase.io/automated-test-management/",
+      "href": "/automated-test-management/",
+      "text": "Automated Test Management",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "automated-test-management"
+    },
+    {
+      "to": "https://www.qase.io/integrations/",
+      "href": "/integrations/",
+      "text": "Integrations",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "integrations"
+    },
+    {
+      "to": "https://www.qase.io/admin-and-security/",
+      "href": "/admin-and-security/",
+      "text": "Admin & Security",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "admin-and-security"
+    },
+    {
+      "to": "https://www.qase.io/requirements-traceability-matrix/",
+      "href": "/requirements-traceability-matrix/",
+      "text": "Requirements Traceability Matrix",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "requirements-traceability-matrix"
+    },
+    {
+      "to": "https://www.qase.io/product/test-intelligence/",
+      "href": "/product/test-intelligence/",
+      "text": "Test Intelligence",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "product-test-intelligence"
+    },
+    {
+      "to": "https://www.qase.io/mcp-model-context-protocol/",
+      "href": "/mcp-model-context-protocol/",
+      "text": "MCP Server",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "mcp-model-context-protocol"
+    },
+    {
+      "to": "https://www.qase.io/ai-qa-skills/",
+      "href": "/ai-qa-skills/",
+      "text": "QA Skills for Coding Agents",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "ai-qa-skills"
+    },
+    {
+      "to": "https://www.qase.io/qase-api/",
+      "href": "/qase-api/",
+      "text": "API",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "qase-api"
+    },
+    {
+      "to": "https://www.qase.io/qase-cli/",
+      "href": "/qase-cli/",
+      "text": "CLI",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "qase-cli"
+    },
+    {
+      "to": "https://www.qase.io/test-framework-reporters/",
+      "href": "/test-framework-reporters/",
+      "text": "Framework Reporters",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "test-framework-reporters"
+    },
+    {
+      "to": "https://www.qase.io/ai-code-verification/",
+      "href": "/ai-code-verification/",
+      "text": "AI Code Verification",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "ai-code-verification"
+    },
+    {
+      "to": "https://www.qase.io/enterprise/",
+      "href": "/enterprise/",
+      "text": "Enterprise",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "enterprise"
+    },
+    {
+      "to": "https://www.qase.io/solutions/financial-services/",
+      "href": "/solutions/financial-services/",
+      "text": "Financial Services",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "solutions-financial-services"
+    },
+    {
+      "to": "https://www.qase.io/solutions/software-development-firms/",
+      "href": "/solutions/software-development-firms/",
+      "text": "Software Development Firms",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "solutions-software-development-firms"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-testrail/",
+      "href": "/comparisons/qase-vs-testrail/",
+      "text": "Qase vs TestRail",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-zephyr/",
+      "href": "/comparisons/qase-vs-zephyr/",
+      "text": "Qase vs Zephyr",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-xray/",
+      "href": "/comparisons/qase-vs-xray/",
+      "text": "Qase vs Xray",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/",
+      "href": "/comparisons/",
+      "text": "All comparisons",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparisons"
+    },
+    {
+      "to": "https://www.qase.io/blog/",
+      "href": "/blog/",
+      "text": "Blog",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "blog"
+    },
+    {
+      "to": "https://www.qase.io/blog/?category=case-study",
+      "href": "/blog/?category=case-study",
+      "text": "Case Studies",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "unread": true,
+      "template": null
+    },
+    {
+      "to": "https://www.qase.io/newsletter/",
+      "href": "/newsletter/",
+      "text": "Newsletter",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "newsletter"
+    },
+    {
+      "to": "https://www.qase.io/blog/nobody-carries-the-code/",
+      "href": "/blog/nobody-carries-the-code/",
+      "text": "Featured Nobody carries the code Why “testing-after” breaks under AI-accelerate…",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "href": "/pricing/",
+        "text": "Pricing"
+      },
+      "seenOn": "https://www.qase.io/",
+      "template": "blog-post"
+    },
+    {
+      "to": "https://www.qase.io/get-demo/",
+      "href": "/get-demo/",
+      "text": "Book a demo",
+      "region": "header",
+      "seenOn": "https://www.qase.io/",
+      "template": "get-demo"
+    },
+    {
+      "to": "https://www.qase.io/ai-software-testing/",
+      "href": "/ai-software-testing/",
+      "text": "AI Software Testing",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "ai-software-testing"
+    },
+    {
+      "to": "https://www.qase.io/privacy/",
+      "href": "/privacy/",
+      "text": "Privacy Policy",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "privacy"
+    },
+    {
+      "to": "https://www.qase.io/solutions/regulated-industries/",
+      "href": "/solutions/regulated-industries/",
+      "text": "Regulated Industries",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "solutions-regulated-industries"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-testmo/",
+      "href": "/comparisons/qase-vs-testmo/",
+      "text": "Qase vs Testmo",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-practitest/",
+      "href": "/comparisons/qase-vs-practitest/",
+      "text": "Qase vs PractiTest",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-tricentis-qtest/",
+      "href": "/comparisons/qase-vs-tricentis-qtest/",
+      "text": "Qase vs qTest",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/comparisons/qase-vs-browserstack/",
+      "href": "/comparisons/qase-vs-browserstack/",
+      "text": "Qase vs BrowserStack",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "comparison"
+    },
+    {
+      "to": "https://www.qase.io/terms/",
+      "href": "/terms/",
+      "text": "Terms of Service",
+      "region": "footer",
+      "seenOn": "https://www.qase.io/",
+      "template": "terms"
+    },
+    {
+      "to": "https://www.qase.io/",
+      "href": "/",
+      "text": "Qase home",
+      "region": "header",
+      "seenOn": "https://www.qase.io/terms/",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.qase.io/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase — Shipping velocity meets release quality",
+      "sharedHeadings": [
+        "Shipping velocity meets release quality",
+        "Development got faster. QA didn't.The gap is growing.",
+        "With Qase, you'll never have to ask:“Are we good to ship?”",
+        "See all results in one view with zero blind spots",
+        "Turn test debt into test automation",
+        "Replace release anxiety with release confidence",
+        "Deep integrations with the tools your team already runs",
+        "Qase studies",
+        "How SUSE Matured QA with Qase",
+        "Features that smooth quality for everyone",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Take a tour",
+            "Workspace Projects Integrations Dashboards Queries Engine..."
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Take a tour']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is Qase?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is Qase different from other QA tools?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How is Qase different from other QA')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does AI work in Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does AI work in Qase?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which integrations does Qase support?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which integrations does Qase support?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the Qase MCP server?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is the Qase MCP server?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is Qase priced?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How is Qase priced?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase help teams make release decisions faster?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Qase help teams make release')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "terms",
+      "name": "TermsPage",
+      "urlPatterns": [
+        "/terms/"
+      ],
+      "pages": [
+        "https://www.qase.io/terms/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of Use | Qase",
+      "sharedHeadings": [
+        "Terms of Use",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/terms/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /blog/selenium-conference-chicago-2023/, shares 64% of its layout and 50% of its headings)"
+      }
+    },
+    {
+      "id": "qase-cli",
+      "name": "QaseCliPage",
+      "urlPatterns": [
+        "/qase-cli/"
+      ],
+      "pages": [
+        "https://www.qase.io/qase-cli/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase CLI — Report Test Results from Any CI | Qase",
+      "sharedHeadings": [
+        "Get any test result into Qase from the command line",
+        "What the CLI does",
+        "Create a run",
+        "Upload results",
+        "Complete the run",
+        "Run only what a plan needs",
+        "Environments and milestones",
+        "Runs anywhere your CI does",
+        "From a results file to a Qase run",
+        "Three commands from test output to a finished run",
+        "Or drop the actions into a workflow",
+        "CLI or reporter?",
+        "Use the CLI when",
+        "Use a reporter when",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which result formats can the Qase CLI upload?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which result formats can the Qase CLI')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I install the Qase CLI?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I install the Qase CLI?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which CI systems does the CLI work with?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which CI systems does the CLI work with?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the difference between the CLI and a framework re..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the difference between the CLI')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is the Qase CLI open source?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is the Qase CLI open source?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-cli/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /qase-api/, shares 94% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "comparison",
+      "name": "ComparisonPage",
+      "urlPatterns": [
+        "/comparisons/*"
+      ],
+      "pages": [
+        "https://www.qase.io/comparisons/qase-vs-testrail/",
+        "https://www.qase.io/comparisons/qase-vs-zephyr/",
+        "https://www.qase.io/comparisons/qase-vs-xray/",
+        "https://www.qase.io/comparisons/qase-vs-testmo/",
+        "https://www.qase.io/comparisons/qase-vs-practitest/",
+        "https://www.qase.io/comparisons/qase-vs-tricentis-qtest/",
+        "https://www.qase.io/comparisons/qase-vs-browserstack/"
+      ],
+      "repeated": true,
+      "knownUrls": 7,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Feature",
+        "Flexible pricing for any QA team",
+        "Free",
+        "Teams",
+        "Enterprise",
+        "FAQs"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Monthly"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Monthly']",
+          "stability": "OK",
+          "pages": 7,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Best Value Yearly Save 17%"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Best ValueYearlySave 17%']",
+          "stability": "OK",
+          "pages": 7,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase integrate with Jira?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does Qase integrate with Jira?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How easy is it to migrate from TestRail to Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How easy is it to migrate from TestRail')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support automation and CI/CD workflows?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support automation and CI/CD')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can we import our test cases and results from TestRail?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can we import our test cases and results')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 7,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testrail/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase integrate with Jira compared to Zephyr Ente..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Qase integrate with Jira')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-zephyr/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How easy is it to migrate from Zephyr Enterprise to Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How easy is it to migrate from Zephyr')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-zephyr/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support test automation and CI/CD?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support test automation and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-zephyr/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about support and reliability?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What about support and reliability?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-zephyr/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Xray's Jira-native model affect day-to-day work?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"How does Xray's Jira-native model affect\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-xray/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What happens to cost and access as we scale?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What happens to cost and access as we')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-xray/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will Xray keep up with big-project automation?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will Xray keep up with big-project')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-xray/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does the architecture impact performance and admin ov..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does the architecture impact')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-xray/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase integrate with Jira and CI/CD tools?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Qase integrate with Jira and')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testmo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support Shared Steps and reusable flows?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support Shared Steps and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testmo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about pricing and stakeholder access?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What about pricing and stakeholder')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testmo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do the AI roadmaps compare?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do the AI roadmaps compare?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-testmo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase compare to PractiTest on ease of use?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Qase compare to PractiTest on')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-practitest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How easy is it to migrate from PractiTest to Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How easy is it to migrate from')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-practitest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about reporting and stakeholder visibility?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What about reporting and stakeholder')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-practitest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do API and automation capabilities compare?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do API and automation capabilities')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-practitest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What makes Qase's RTM “dynamic”?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()=\"What makes Qase's RTM “dynamic”?\"]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-tricentis-qtest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support a broad range of testing methods?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support a broad range of')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-tricentis-qtest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I build custom analytics beyond standard dashboards?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I build custom analytics beyond')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-tricentis-qtest/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase replace BrowserStack?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Qase replace BrowserStack?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-browserstack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do the AI offerings differ?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do the AI offerings differ?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-browserstack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why is BrowserStack's pricing controversial for automatio..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Why is BrowserStack's pricing\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-browserstack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where does Qase clearly outperform BrowserStack on test m..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Where does Qase clearly outperform')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/qase-vs-browserstack/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 7 pages read look alike (layout 100% the same, headings 42%) and share the address pattern /comparisons/*; joined by: the layouts agree, with some headings shared (18 comparisons); the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 18
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing/"
+      ],
+      "pages": [
+        "https://www.qase.io/pricing/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Pricing - Test Management Plans | Qase",
+      "sharedHeadings": [
+        "One system of record for all your testing",
+        "Free",
+        "Teams",
+        "Enterprise",
+        "Compare plans",
+        "FreeGet started",
+        "TeamsTry free for 14 Days",
+        "EnterpriseBook a demo",
+        "UsersFull seats for people who create and run tests.",
+        "Test runsCreate manual and automated test runs and track results.",
+        "Test case managementCreate and manage your test model tree without limitations.",
+        "Defect managementCreate and manage defects linked to test runs.",
+        "Shared stepsAvoid duplication across test case steps.",
+        "Custom fieldsCustomize Qase around your team workflow.",
+        "Test data accessData retention scales by plan.",
+        "AI creditsMonthly AI credits for AI-powered test generation and automation.",
+        "MCP ServerConnect AI agents and tools to your Qase workspace.",
+        "Hosted MCP ServerLeave the security and infrastructure to Qase",
+        "Quality SupervisorReady-made QA skills for your AI assistant.",
+        "IntegrationsJira, Linear, YouTrack, GitHub, GitLab, and 35+ more.",
+        "Test results submitted via APIMonthly API-submitted test result volume.",
+        "API rate limitRequests per minute, shared across all workspace API tokens.",
+        "WebhooksGet notified when test project data changes.",
+        "Requirements managementManage requirements directly in Qase.",
+        "Dashboards & reportsWidgetized dashboards, metrics, and real-time insights.",
+        "Qase query languageFilter and find any test artifact with advanced queries.",
+        "Role-based access controlCreate roles and assign access rights for your team.",
+        "Multi-workspace SSOExtend SAML 2.0 SSO across multiple workspaces.",
+        "Audit logsTrack every action performed in the workspace.",
+        "Dedicated clusterRun Qase in a separate Virtual Private Cloud installation.",
+        "Custom domainUse a company subdomain and add a custom CNAME record.",
+        "Credit cardPay by credit card with automatic monthly or annual billing.",
+        "ACH or bank transferPay by ACH or wire transfer against an invoice.",
+        "Net termsAnnual invoice-based billing.",
+        "Support channel24/5 coverage, Mon-Fri.",
+        "Priority queue",
+        "First response time",
+        "Customer success managerWork with a dedicated customer success manager.",
+        "White-glove onboardingGuided setup and implementation support.",
+        "Migration servicesMove existing test cases and data into Qase.",
+        "Custom POCTailored to your organization, 100% credited on signup.",
+        "MSAAgreement and SLA tailored to your organization.",
+        "Security ReviewGuided vendor security review.",
+        "Non-Standard TermsCustom contract terms and conditions.",
+        "Product Q&A",
+        "Data security",
+        "File storage limits",
+        "Team size changes",
+        "Payment types accepted",
+        "2,000+ teams run their testing on Qase",
+        "FAQs",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Monthly"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Monthly']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Best Value Yearly Save 17%"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Best ValueYearlySave 17%']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Filter comparison features",
+            "Search"
+          ],
+          "region": "main",
+          "xpath": "//div[@id='compare-plans']//tr[th[normalize-space()='FreeGet started']]//input[@aria-label='Filter comparison features']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a free trial for paid plans?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is there a free trial for paid plans?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What are AI credits and how are they used?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What are AI credits and how are they')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What happens when I run out of AI credits?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What happens when I run out of AI')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is pricing per user or per team?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is pricing per user or per team?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the difference between monthly and annual billing?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the difference between monthly')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I change my plan after signing up?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I change my plan after signing up?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Enterprise pricing work?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does Enterprise pricing work?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do collaborator seat users count toward my seat limit?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do collaborator seat users count toward')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does storage work across plans?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does storage work across plans?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/pricing/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/, shares 50% of its layout and 9% of its headings)"
+      }
+    },
+    {
+      "id": "product",
+      "name": "ProductPage",
+      "urlPatterns": [
+        "/product/"
+      ],
+      "pages": [
+        "https://www.qase.io/product/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Management Platform | Qase",
+      "sharedHeadings": [
+        "Simplify and scale your testing with Qase",
+        "Who is Qase for?",
+        "Fragmented tooling",
+        "Slow QA workflows",
+        "Automation that is hard to manage",
+        "Too many manual tests",
+        "Limited visibility for leaders",
+        "Tired of waiting for support",
+        "How it works",
+        "Test faster, more accurately",
+        "Better QA and dev collaboration",
+        "Reporting and visibility",
+        "Smart Test Wizard and global shared steps",
+        "Structured test suites and traceability matrix",
+        "24/5 Support",
+        "AI features for the way the world works today",
+        "Automated test analysis",
+        "Convert to automated",
+        "Test case generator",
+        "Unify Your QA Teams and Scale Testing From One Platform",
+        "Manual-first teams",
+        "Automation-heavy teams",
+        "QA Leaders",
+        "Flexible pricing for any QA team",
+        "Free",
+        "Teams",
+        "Enterprise",
+        "2,000+ teams run their testing on Qase",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Monthly"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Monthly']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Best Value Yearly Save 17%"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Best ValueYearlySave 17%']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does Qase AI do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does Qase AI do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which automation frameworks does Qase support?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which automation frameworks does Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does requirements traceability work?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does requirements traceability work?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What reporting does Qase provide?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What reporting does Qase provide?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can Qase manage both manual and automated tests?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can Qase manage both manual and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Qase integrate with CI/CD pipelines?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Qase integrate with CI/CD')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /ai-software-testing/, shares 92% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "automated-test-management",
+      "name": "AutomatedTestManagementPage",
+      "urlPatterns": [
+        "/automated-test-management/"
+      ],
+      "pages": [
+        "https://www.qase.io/automated-test-management/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Automated Test Management | Qase",
+      "sharedHeadings": [
+        "Automated test management",
+        "Prevent failures. Improve testability. Release with confidence.",
+        "Best-practices scaling",
+        "TestOps for DevOps",
+        "Agile friendly",
+        "Ready-to-go integrations with 20+ testing frameworks",
+        "Test-as-code approach",
+        "Control plane for all your tests",
+        "Query for smart sorting",
+        "Every test type, one workspace.",
+        "Unit tests",
+        "Integration tests",
+        "End-to-end tests",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/automated-test-management/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/test-intelligence/, shares 85% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "integrations",
+      "name": "IntegrationsPage",
+      "urlPatterns": [
+        "/integrations/"
+      ],
+      "pages": [
+        "https://www.qase.io/integrations/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Integrations — Jira, CI, Playwright & More | Qase",
+      "sharedHeadings": [
+        "Explore our Integrations",
+        "Search integrations",
+        "Jira",
+        "Jira Server & Data Center Plugin",
+        "Asana",
+        "Azure DevOps",
+        "Bitbucket",
+        "ClickUp",
+        "Cypress",
+        "Playwright",
+        "GitHub",
+        "GitHub CI",
+        "GitLab",
+        "GitLab CI",
+        "Jenkins",
+        "Linear",
+        "Monday",
+        "Slack",
+        "Discord",
+        "Mattermost",
+        "Microsoft Teams",
+        "Trello",
+        "YouTrack",
+        "Qase CLI",
+        "JavaScript",
+        "Python",
+        "Java",
+        "PHP",
+        "Go",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "integration",
+          "count": 3,
+          "example": {
+            "from": "https://www.qase.io/integrations/",
+            "to": "https://www.qase.io/integrations/azure-devops/",
+            "href": "/integrations/azure-devops/",
+            "text": "Azure DevOps Connect Azure DevOps with Qase to link test artifacts, create work…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "View All"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='View All']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "CI/CD"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='CI/CD']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Chats"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Chats']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Frameworks"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Frameworks']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Issue Tracking"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Issue Tracking']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "search field",
+          "words": [
+            "Search integrations"
+          ],
+          "region": "main",
+          "xpath": "//input[@placeholder='Search integrations']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /comparisons/, shares 87% of its layout and 5% of its headings)"
+      }
+    },
+    {
+      "id": "integration",
+      "name": "IntegrationPage",
+      "urlPatterns": [
+        "/integrations/*"
+      ],
+      "pages": [
+        "https://www.qase.io/integrations/youtrack/",
+        "https://www.qase.io/integrations/github-ci/",
+        "https://www.qase.io/integrations/azure-devops/"
+      ],
+      "repeated": true,
+      "knownUrls": 17,
+      "titlePattern": "{name} integration | Qase",
+      "sharedHeadings": [
+        "Why teams trust Qase",
+        "How it works",
+        "2,000+ teams run their testing on Qase",
+        "FAQs",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Can I link a YouTrack issue to test cases?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I link a YouTrack issue to test')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I associate YouTrack issues with test runs?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I associate YouTrack issues with')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I link YouTrack issues to defects?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I link YouTrack issues to defects?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I create a YouTrack issue when filing a defect?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I create a YouTrack issue when')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there automatic status sync between YouTrack and Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there automatic status sync between')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 3,
+          "seenOn": "https://www.qase.io/integrations/youtrack/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I create a GitHub issue when filing a defect?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I create a GitHub issue when filing')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/github-ci/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I link GitHub issues to Qase test cases, runs, and de..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I link GitHub issues to Qase test')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/github-ci/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will statuses sync between GitHub and Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will statuses sync between GitHub and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/github-ci/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I trigger automated workflows from Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I trigger automated workflows from')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/github-ci/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What permissions are required for installation?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What permissions are required for')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/github-ci/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I link Azure DevOps work items to test cases?"
+          ],
+          "region": "main",
+          "xpath": "//div[div/h2[normalize-space()='FAQs']]/div[2]/div[1]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/azure-devops/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I link Azure DevOps work items to test runs?"
+          ],
+          "region": "main",
+          "xpath": "//div[div/h2[normalize-space()='FAQs']]/div[2]/div[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/azure-devops/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I link Azure DevOps work items to defects?"
+          ],
+          "region": "main",
+          "xpath": "//div[div/h2[normalize-space()='FAQs']]/div[2]/div[3]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/azure-devops/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I create a work item when filing a defect?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I create a work item when filing a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/azure-devops/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will status updates sync between Qase and Azure DevOps?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will status updates sync between Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/integrations/azure-devops/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 98% the same, headings 55%) and share the address pattern /integrations/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://www.qase.io/blog/nobody-carries-the-code/",
+        "https://www.qase.io/blog/tiden-launch/",
+        "https://www.qase.io/blog/vibe-coding-comparative-advantage/",
+        "https://www.qase.io/blog/q3-2025-qase-product-updates/",
+        "https://www.qase.io/blog/code-review-best-practices/",
+        "https://www.qase.io/blog/mcp-adoption-trends/",
+        "https://www.qase.io/blog/quality-engineering-meetups-in-berlin-2/",
+        "https://www.qase.io/blog/component-testing-a-complete-guide/",
+        "https://www.qase.io/blog/chatgpt-and-propaganda/",
+        "https://www.qase.io/blog/manual-and-automated-test-results/",
+        "https://www.qase.io/blog/defect-management/",
+        "https://www.qase.io/blog/deadlines-estimations-what-do-i-do-with-them-codementor/",
+        "https://www.qase.io/blog/agiletd-open-air-2023-recap/",
+        "https://www.qase.io/blog/beyond-quality-community-podcast/",
+        "https://www.qase.io/blog/buggy-world/",
+        "https://www.qase.io/blog/isento-qase-case-study/",
+        "https://www.qase.io/blog/qase-january-updates/",
+        "https://www.qase.io/blog/how-to-prioritize-risks-for-testing/",
+        "https://www.qase.io/blog/crowdstrike-outage-from-a-qa-perspective/",
+        "https://www.qase.io/blog/qase-the-future-of-software-testing/",
+        "https://www.qase.io/blog/behavior-driven-development/",
+        "https://www.qase.io/blog/quality-is-engineering/",
+        "https://www.qase.io/blog/qase-march-2024-updates/",
+        "https://www.qase.io/blog/december-2024-quality-engineering-meetup-in-amsterdam/",
+        "https://www.qase.io/blog/quality-and-time-pressure/",
+        "https://www.qase.io/blog/cast-2026-recap/",
+        "https://www.qase.io/blog/to-automate-or-not-to-automate/",
+        "https://www.qase.io/blog/the-testers-table-e2-the-skills-that-got-us-and-keep-us-in-testing/",
+        "https://www.qase.io/blog/selenium-conference-chicago-2023/"
+      ],
+      "repeated": true,
+      "knownUrls": 308,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 7,
+          "example": {
+            "from": "https://www.qase.io/blog/nobody-carries-the-code/",
+            "to": "https://www.qase.io/blog/vibe-coding-comparative-advantage/",
+            "href": "/blog/vibe-coding-comparative-advantage/",
+            "text": "AI What a 19th century economist taught me about vibe coding Glen Holmes Dec 9,…"
+          }
+        },
+        {
+          "template": "lp-economics-of-testing",
+          "count": 1,
+          "example": {
+            "from": "https://www.qase.io/blog/nobody-carries-the-code/",
+            "to": "https://www.qase.io/lp/economics-of-testing/",
+            "href": "/lp/economics-of-testing/",
+            "text": "Economics of Testing"
+          }
+        },
+        {
+          "template": "lp-qase-perspectives",
+          "count": 1,
+          "example": {
+            "from": "https://www.qase.io/blog/nobody-carries-the-code/",
+            "to": "https://www.qase.io/lp/qase-perspectives-on-ai-in-testing/",
+            "href": "/lp/qase-perspectives-on-ai-in-testing/",
+            "text": "Download the full booklet as a PDF"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy article link"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy article link']",
+          "stability": "Strong",
+          "pages": 29,
+          "seenOn": "https://www.qase.io/blog/nobody-carries-the-code/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 29,
+          "seenOn": "https://www.qase.io/blog/nobody-carries-the-code/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 29,
+          "seenOn": "https://www.qase.io/blog/nobody-carries-the-code/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 29,
+          "seenOn": "https://www.qase.io/blog/nobody-carries-the-code/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 29,
+          "seenOn": "https://www.qase.io/blog/nobody-carries-the-code/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 29 pages read look alike (layout 90% the same, headings 10% alike once each page's own name is set aside; none is on every page) and share the address pattern /blog/*; joined by: a listing: nearly the same layout, in one folder pattern (208 comparisons); the layouts agree, with some headings shared (146 comparisons); the headings agree, with some layout shared (17 comparisons); 35 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 208
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 146
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 17
+          }
+        ],
+        "apart": 35
+      }
+    },
+    {
+      "id": "solutions-financial-services",
+      "name": "SolutionsFinancialServicesPage",
+      "urlPatterns": [
+        "/solutions/financial-services/"
+      ],
+      "pages": [
+        "https://www.qase.io/solutions/financial-services/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Management for Financial Services | Qase",
+      "sharedHeadings": [
+        "Development got faster, QA didn't",
+        "Four problems, all of them growing",
+        "Test debt compounds",
+        "Results scatter",
+        "Traceability breaks down",
+        "Release readiness is a conversation, not a fact",
+        "Every test case traces back to a requirement",
+        "Go/no-go based on data, not conversation",
+        "Surface risk before the release, not after it",
+        "The record exists whether you need it next week or next year",
+        "Defects don't live in a Slack thread",
+        "Why engineering teams in financial services choose Qase",
+        "Traceability that survives a review",
+        "System of record",
+        "Infrastructure built for regulated environments",
+        "35+ integrations",
+        "Risk-based testing for financial services teams",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 1,
+          "example": {
+            "from": "https://www.qase.io/solutions/financial-services/",
+            "to": "https://www.qase.io/blog/how-to-prioritize-risks-for-testing/",
+            "href": "/blog/how-to-prioritize-risks-for-testing/",
+            "text": "How to prioritize risks for testing"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/financial-services/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /solutions/software-development-firms/, shares 83% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "admin-and-security",
+      "name": "AdminAndSecurityPage",
+      "urlPatterns": [
+        "/admin-and-security/"
+      ],
+      "pages": [
+        "https://www.qase.io/admin-and-security/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Admin & Security — SSO, Roles, Audit Logs | Qase",
+      "sharedHeadings": [
+        "Know who can do what, and prove it",
+        "Control who gets in and what they can change",
+        "Single sign-on",
+        "SCIM provisioning",
+        "Roles and permissions",
+        "Project access",
+        "Audit logs",
+        "API token management",
+        "Security your reviewers can check",
+        "Encrypted in transit and at rest",
+        "Backups with point-in-time recovery",
+        "Tested by a third party every year",
+        "Audited controls",
+        "Hosted on AWS, in the US or EU",
+        "Documents for your security review",
+        "AI on your terms",
+        "Your data is not used for training",
+        "Turn AI off for the workspace",
+        "Decide who can use AI",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "What security certifications does Qase hold?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What security certifications does Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support SSO and SCIM provisioning?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support SSO and SCIM')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can we require everyone to sign in with SSO?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can we require everyone to sign in with')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What do audit logs record, and how long are they kept?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What do audit logs record, and how long')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is our data used to train AI models?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is our data used to train AI models?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can we get a dedicated cloud environment?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can we get a dedicated cloud')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/admin-and-security/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /mcp-model-context-protocol/, shares 92% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "requirements-traceability-matrix",
+      "name": "RequirementsTraceabilityMatrixPage",
+      "urlPatterns": [
+        "/requirements-traceability-matrix/"
+      ],
+      "pages": [
+        "https://www.qase.io/requirements-traceability-matrix/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Requirements Traceability Matrix (RTM) Software | Qase",
+      "sharedHeadings": [
+        "Know which requirements are tested. Know which aren't.",
+        "Built from the trackers your team already runs",
+        "“Are we good to ship?” gets asked before every release.",
+        "See what's covered — and what isn't",
+        "More than a coverage view",
+        "AI test generation",
+        "Versioned snapshots",
+        "From connected tool to coverage view",
+        "Connect your tracker",
+        "Link cases to requirements",
+        "See coverage and gaps",
+        "The traceability chain your auditor is looking for",
+        "Requirement to result",
+        "Frozen at execution time",
+        "Export-ready",
+        "Why teams choose Qase",
+        "Requirement-first",
+        "Requirement to defect",
+        "No new tools",
+        "Per-tester pricing",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "integration",
+          "count": 1,
+          "example": {
+            "from": "https://www.qase.io/requirements-traceability-matrix/",
+            "to": "https://www.qase.io/integrations/azure-devops/",
+            "href": "/integrations/azure-devops/",
+            "text": "Azure DevOps"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/requirements-traceability-matrix/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /automated-test-management/, shares 73% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "mcp-model-context-protocol",
+      "name": "McpModelContextProtocolPage",
+      "urlPatterns": [
+        "/mcp-model-context-protocol/"
+      ],
+      "pages": [
+        "https://www.qase.io/mcp-model-context-protocol/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase MCP — Model Context Protocol Server | Qase",
+      "sharedHeadings": [
+        "The MCP Server for AI Test Management",
+        "AI writes tests. Nobody manages them. Until now.",
+        "No traceability or coverage",
+        "No governance or compliance",
+        "No human oversight",
+        "The solution",
+        "Full traceability, built in",
+        "Enterprise governance by default",
+        "Human review at every step",
+        "Everything you need, nothing you don't",
+        "Test cases & runs",
+        "Query your TMS",
+        "Defect tracking",
+        "Full API coverage",
+        "Bulk operations",
+        "Enterprise ready",
+        "Three minutes to connect",
+        "Get your API token",
+        "Add the MCP server to your client",
+        "Query Qase from your assistant",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which AI clients work with Qase MCP?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which AI clients work with Qase MCP?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which Qase plans include MCP?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which Qase plans include MCP?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need Quality Supervisor to use the MCP server?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need Quality Supervisor to use the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can an AI assistant change or delete my test data without..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can an AI assistant change or delete my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where does my data go?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Where does my data go?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is it open source?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is it open source?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/mcp-model-context-protocol/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /admin-and-security/, shares 92% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "ai-qa-skills",
+      "name": "AiQaSkillsPage",
+      "urlPatterns": [
+        "/ai-qa-skills/"
+      ],
+      "pages": [
+        "https://www.qase.io/ai-qa-skills/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Quality Supervisor — QA Skills for Your AI Coding Agent | Qase",
+      "sharedHeadings": [
+        "QA skills for your coding agent",
+        "What your AI harness needs to protect quality",
+        "Knowing what to ask",
+        "Guardrails in code",
+        "Answers you can check",
+        "Eight skills, one plugin",
+        "Coverage gaps",
+        "Failure triage",
+        "Flaky tests",
+        "Release readiness",
+        "Quality pulse",
+        "Change impact",
+        "Autotest linking",
+        "Automation priorities",
+        "Guardrails in the plugin, not the prompt",
+        "No delete operations",
+        "Writes wait for you",
+        "The query behind every finding",
+        "Up and running in three steps",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy /quality-supervisor:quality-report",
+            "/quality-supervisor:quality-report"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy /quality-supervisor:quality-report']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is Quality Supervisor?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is Quality Supervisor?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which Qase plans include Quality Supervisor?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which Qase plans include Quality')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which AI clients does Quality Supervisor run in?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which AI clients does Quality Supervisor')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I install Quality Supervisor?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I install Quality Supervisor?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Quality Supervisor read my codebase?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Quality Supervisor read my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can an AI assistant change or delete my test data without..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can an AI assistant change or delete my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I know an AI answer about my tests is right?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I know an AI answer about my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Where does my data go?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Where does my data go?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is Quality Supervisor open source?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is Quality Supervisor open source?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-qa-skills/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /admin-and-security/, shares 83% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "lp-economics-of-testing",
+      "name": "LpEconomicsOfTestingPage",
+      "urlPatterns": [
+        "/lp/economics-of-testing/"
+      ],
+      "pages": [
+        "https://www.qase.io/lp/economics-of-testing/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase — The economics of testing",
+      "sharedHeadings": [
+        "The economics of testing",
+        "“How Much Testing Do We Need?”",
+        "What's Inside:",
+        "Ship quality software faster with Qase"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /lp/qase-perspectives-on-ai-in-testing/, shares 80% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "qase-api",
+      "name": "QaseApiPage",
+      "urlPatterns": [
+        "/qase-api/"
+      ],
+      "pages": [
+        "https://www.qase.io/qase-api/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase API — REST API for Test Management | Qase",
+      "sharedHeadings": [
+        "Everything in Qase, available over REST",
+        "The whole system of record, not a subset",
+        "Test cases and suites",
+        "Runs and results",
+        "Defects",
+        "Search with QQL",
+        "Plans, milestones, environments",
+        "Attachments",
+        "A first request takes one line",
+        "Authenticate with one header",
+        "Or use an official client",
+        "Built to be run by a team, not one script",
+        "A token carries its owner's permissions",
+        "Published rate limits",
+        "API actions are audited",
+        "Three more ways in, all on the same API",
+        "Framework reporters",
+        "CLI",
+        "MCP Server",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I authenticate with the Qase API?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I authenticate with the Qase API?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What are the API rate limits?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What are the API rate limits?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which languages have an official API client?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which languages have an official API')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is the API available on the Free plan?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is the API available on the Free plan?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Should I use the API or the MCP server?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Should I use the API or the MCP server?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/qase-api/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /qase-cli/, shares 94% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "test-framework-reporters",
+      "name": "TestFrameworkReportersPage",
+      "urlPatterns": [
+        "/test-framework-reporters/"
+      ],
+      "pages": [
+        "https://www.qase.io/test-framework-reporters/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Framework Reporters for Playwright, Cypress, pytest & More | Qase",
+      "sharedHeadings": [
+        "Automated results in Qase the moment your tests finish",
+        "A reporter for the framework you already use",
+        "JavaScript and TypeScript",
+        "Python",
+        "Java and Kotlin",
+        "C#",
+        "Go",
+        "PHP",
+        "Two small changes to your project",
+        "Tell the reporter where to send results",
+        "Link a test, then run it the way you always do",
+        "More than a pass or fail",
+        "Link tests to test cases",
+        "Or let Qase create the cases",
+        "Steps, attachments, parameters",
+        "Runs handled for you",
+        "Run a test plan",
+        "Local report as a fallback",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Copy install command"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy install command']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which test frameworks have a Qase reporter?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which test frameworks have a Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I have to create test cases in Qase before reporting r..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I have to create test cases in Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can developers run tests locally without sending results..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can developers run tests locally without')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What if my framework has no Qase reporter?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What if my framework has no Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Are the reporters open source?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Are the reporters open source?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/test-framework-reporters/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /qase-api/, shares 98% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "ai-code-verification",
+      "name": "AiCodeVerificationPage",
+      "urlPatterns": [
+        "/ai-code-verification/"
+      ],
+      "pages": [
+        "https://www.qase.io/ai-code-verification/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Code Verification for coding agents | Qase",
+      "sharedHeadings": [
+        "Verify that your coding agents built what you asked for",
+        "Agents write the code. Someone still has to check it.",
+        "The agent grades its own work.",
+        "Review became the bottleneck.",
+        "The original ask disappears.",
+        "One record of what was asked, checked on every change",
+        "FAQs",
+        "See your agents' work checked against what you asked",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Platform"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Platform']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Solutions']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Resources']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is AI Code Verification?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What is AI Code Verification?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does it relate to Qase?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does it relate to Qase?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does a model grade the diff?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does a model grade the diff?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which coding agents does it work with?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which coding agents does it work with?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I get access during the beta?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I get access during the beta?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-code-verification/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /admin-and-security/, shares 70% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "solutions-software-development-firms",
+      "name": "SolutionsSoftwareDevelopmentFirmsPage",
+      "urlPatterns": [
+        "/solutions/software-development-firms/"
+      ],
+      "pages": [
+        "https://www.qase.io/solutions/software-development-firms/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "QA for Software Development Firms — Qase | Qase",
+      "sharedHeadings": [
+        "The bottleneck on client builds isn't building",
+        "Four problems, compounded by client delivery",
+        "Test debt compounds",
+        "Results scatter",
+        "Traceability breaks down",
+        "Release readiness is a conversation, not a fact",
+        "The client sees the same dashboard you do",
+        "Your team, your client's team, their integration partners, one place",
+        "Each client is its own project, common patterns carry forward",
+        "Launch is not the end of the engagement",
+        "Works with the issue tracker your clients use",
+        "From kickoff to launch, one workspace, every organization",
+        "Form Factory: turning QA into client-ready evidence",
+        "Why software firms choose Qase",
+        "QA as a client-facing deliverable",
+        "Evidence at launch, not faith",
+        "Continuous release management",
+        "Repeatability across engagements",
+        "Scales across engagements",
+        "Concurrent engagement management",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/software-development-firms/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /solutions/financial-services/, shares 83% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "enterprise",
+      "name": "EnterprisePage",
+      "urlPatterns": [
+        "/enterprise/"
+      ],
+      "pages": [
+        "https://www.qase.io/enterprise/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Enterprise Test Management — Security & Scale | Qase",
+      "sharedHeadings": [
+        "Quality is your reputation.Command it.",
+        "Built for the Enterprise, Fits into Every Stage of Your SDLC",
+        "Planning & Requirements",
+        "Design",
+        "Development",
+        "Testing",
+        "Deployment",
+        "Tired of waiting for support",
+        "Enterprise Features",
+        "Enterprise Access & Control",
+        "Read-Only Visibility for All",
+        "Dedicated Success Partner",
+        "Scale with Confidence",
+        "AI-accelerated workflow",
+        "Enterprise SLA & Compliance",
+        "Why Industry Leaders Choose Qase",
+        "Purpose-Built for Enterprise",
+        "Fastest Time-to-Value",
+        "True AI-Powered Intelligence",
+        "Unified Ecosystem",
+        "Trusted by QA Leaders Worldwide",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "What security certifications does Qase hold?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What security certifications does Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support SSO and SCIM provisioning?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support SSO and SCIM')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can we get a dedicated cloud environment?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can we get a dedicated cloud')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does enterprise onboarding and support work?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does enterprise onboarding and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What integrations does Qase offer?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What integrations does Qase offer?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is Qase GDPR compliant?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is Qase GDPR compliant?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/enterprise/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /admin-and-security/, shares 74% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "comparisons",
+      "name": "ComparisonsPage",
+      "urlPatterns": [
+        "/comparisons/"
+      ],
+      "pages": [
+        "https://www.qase.io/comparisons/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Compare Qase vs. TestRail, Xray, Zephyr & More | Qase",
+      "sharedHeadings": [
+        "See How Qase Stacks Up",
+        "Qase vs. TestRail",
+        "Qase vs. Xray",
+        "Qase vs. Zephyr",
+        "Qase vs. TestMo",
+        "Qase vs. PractiTest",
+        "Qase vs. BrowserStack",
+        "Qase vs. Tricentis qTest",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/comparisons/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms/, shares 78% of its layout and 18% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog/"
+      ],
+      "pages": [
+        "https://www.qase.io/blog/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Blog and Resources | Qase",
+      "sharedHeadings": [
+        "Blog",
+        "How Form Factory Gets Stakeholders to the Launch Line with Qase",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 28,
+          "example": {
+            "from": "https://www.qase.io/blog/",
+            "to": "https://www.qase.io/blog/vibe-coding-comparative-advantage/",
+            "href": "/blog/vibe-coding-comparative-advantage/",
+            "text": "AI What a 19th century economist taught me about vibe coding Glen Holmes Dec 9,…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Search posts…"
+          ],
+          "region": "main",
+          "xpath": "//input[@placeholder='Search posts…']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/blog/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "All categories"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='All categories']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/blog/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Load more"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Load more']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/blog/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/blog/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms/, shares 67% of its layout and 40% of its headings)"
+      }
+    },
+    {
+      "id": "newsletter",
+      "name": "NewsletterPage",
+      "urlPatterns": [
+        "/newsletter/"
+      ],
+      "pages": [
+        "https://www.qase.io/newsletter/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase newsletter for testers and QA leaders",
+      "sharedHeadings": [
+        "The Qase newsletter",
+        "Sign up for the Qase newsletter",
+        "Past issues"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "newsletter-december",
+          "count": 1,
+          "example": {
+            "from": "https://www.qase.io/newsletter/",
+            "to": "https://www.qase.io/newsletter/december-2026/",
+            "href": "/newsletter/december-2026/",
+            "text": "December 2026 Everything old is new again (plus a comic) Why pairwise, fuzzing …"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Platform"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Platform']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Solutions']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Resources']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /newsletter/december-2026/, shares 70% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "get-demo",
+      "name": "GetDemoPage",
+      "urlPatterns": [
+        "/get-demo/"
+      ],
+      "pages": [
+        "https://www.qase.io/get-demo/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Book a Demo — See Test Management Live | Qase",
+      "sharedHeadings": [
+        "Get started with Qase",
+        "Let's get you booked",
+        "Full Name*",
+        "Work Email*",
+        "Company Name*",
+        "What are you most interested in?*",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Platform"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Platform']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Solutions"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Solutions']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Resources"
+          ],
+          "region": "header",
+          "xpath": "//div[div/a[normalize-space()='Start trial']]//button[normalize-space()='Resources']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Full Name*",
+            "Please enter your first and last name",
+            "fullname"
+          ],
+          "region": "main",
+          "form": "a form: Schedule My Demo",
+          "required": true,
+          "xpath": "//input[@name='fullname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Schedule My Demo",
+          "required": true,
+          "xpath": "//input[ancestor::label[normalize-space()='Work Email*']]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company Name*",
+            "company"
+          ],
+          "region": "main",
+          "form": "a form: Schedule My Demo",
+          "required": true,
+          "xpath": "//input[@name='company']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "What are you most interested in?*",
+            "solution_interest"
+          ],
+          "region": "main",
+          "form": "a form: Schedule My Demo",
+          "required": true,
+          "options": [
+            "Select…",
+            "Pass audits with traceability from requirement to test result",
+            "Connect our AI tools to our test cases",
+            "Know when a release is ready to ship",
+            "Know what else an AI code change could break"
+          ],
+          "xpath": "//select[@name='solution_interest']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Schedule My Demo"
+          ],
+          "region": "main",
+          "form": "a form: Schedule My Demo",
+          "xpath": "//button[normalize-space()='Schedule My Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//input[@placeholder='Enter your email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/get-demo/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms/, shares 68% of its layout and 11% of its headings)"
+      }
+    },
+    {
+      "id": "ai-software-testing",
+      "name": "AiSoftwareTestingPage",
+      "urlPatterns": [
+        "/ai-software-testing/"
+      ],
+      "pages": [
+        "https://www.qase.io/ai-software-testing/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "AI Software Testing — Automate QA | Qase",
+      "sharedHeadings": [
+        "From requirement to automated test, in minutes",
+        "Who are Qase's native AI features for?",
+        "Automation that's too hard to start",
+        "Automation that takes too long to build",
+        "Slow test runs",
+        "Fragile tests that break often",
+        "Hard to understand failures",
+        "No clear picture of coverage",
+        "Easily identify automation-ready tests",
+        "Convert manual tests to automated",
+        "Generate tests from requirements",
+        "Debug with plain English",
+        "Non-black-box approach",
+        "What makes Qase different",
+        "Human-in-the-loop mode",
+        "Convert to automated",
+        "Frameworks integration",
+        "Flexible pricing for any QA team",
+        "Free",
+        "Teams",
+        "Enterprise",
+        "2,000+ teams run their testing on Qase",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Monthly"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Monthly']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Best Value Yearly Save 17%"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Best ValueYearlySave 17%']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need to know how to code to use Qase's AI features?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need to know how to code to use')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I bring my existing automated tests?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I bring my existing automated tests?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What languages and frameworks does Qase support?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What languages and frameworks does Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does pricing work for Qase's AI features?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"How does pricing work for Qase's AI\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which AI does Qase use?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Which AI does Qase use?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/ai-software-testing/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/, shares 92% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "privacy",
+      "name": "PrivacyPage",
+      "urlPatterns": [
+        "/privacy/"
+      ],
+      "pages": [
+        "https://www.qase.io/privacy/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy | Qase",
+      "sharedHeadings": [
+        "Privacy Policy",
+        "Introduction",
+        "Children Under the Age of 18",
+        "Information We Collect About You and How We Collect It",
+        "Information You Provide to Us",
+        "Information We Collect Through Automatic Data Collection Technologies",
+        "How We Use Your Information",
+        "Disclosure of Your Information",
+        "Your Rights and Choices About How We Use and Disclose Your Information",
+        "Retention of Your Information",
+        "Transfer of Your Information",
+        "Data Security",
+        "Service Providers & Third Party Processors",
+        "Digital Marketing Service Providers.",
+        "Changes to This Privacy Policy",
+        "Contact Us",
+        "General Data Protection Regulation Addendum",
+        "Subject Rights.",
+        "Marketing.",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/privacy/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms/, shares 96% of its layout and 9% of its headings)"
+      }
+    },
+    {
+      "id": "solutions-regulated-industries",
+      "name": "SolutionsRegulatedIndustriesPage",
+      "urlPatterns": [
+        "/solutions/regulated-industries/"
+      ],
+      "pages": [
+        "https://www.qase.io/solutions/regulated-industries/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Management for Regulated Industries | Qase",
+      "sharedHeadings": [
+        "Test management for teams that ship under audit",
+        "The audit asks four questions. Most teams answer them by hand.",
+        "Evidence is assembled, not kept",
+        "Nobody can say what the test was",
+        "Changes go in without a second pair of eyes",
+        "\"Are we good to ship?\" is an opinion",
+        "Every requirement traced to the tests that cover it",
+        "One record of what was tested, when, and by whom",
+        "A numbered version for every change to a test case",
+        "See exactly what changed, and bring it back",
+        "A documented answer before every release",
+        "Change control for your test cases",
+        "Review before a change takes effect",
+        "AI under admin control",
+        "Private projects and custom roles",
+        "Single sign-on and provisioning",
+        "The run remembers the test as it was",
+        "Audit logs for the workspace",
+        "What your security review will ask for",
+        "Reports and certificates",
+        "Identity and access",
+        "Isolation when you need it",
+        "Ship quality software faster with Qase",
+        "FAQs",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "What security certifications does Qase hold?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What security certifications does Qase')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does test case versioning work?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How does test case versioning work?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Which plans include test case versioning?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Which plans include test case')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What do audit logs record, and how long are they kept?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What do audit logs record, and how long')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Qase support SSO and SCIM provisioning?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does Qase support SSO and SCIM')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can we get a dedicated cloud environment?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can we get a dedicated cloud')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/solutions/regulated-industries/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /admin-and-security/, shares 85% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "lp-qase-perspectives",
+      "name": "LpQasePerspectivesPage",
+      "urlPatterns": [
+        "/lp/qase-perspectives-on-ai-in-testing/"
+      ],
+      "pages": [
+        "https://www.qase.io/lp/qase-perspectives-on-ai-in-testing/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase Perspectives on AI in Testing — the booklet",
+      "sharedHeadings": [
+        "Qase Perspectives on AI in Testing",
+        "From the diagnosis to the machinery",
+        "What's inside",
+        "Nobody carries the code",
+        "Test management for AI coding agents",
+        "Ship quality software faster with Qase"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /lp/economics-of-testing/, shares 80% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "product-test-intelligence",
+      "name": "ProductTestIntelligencePage",
+      "urlPatterns": [
+        "/product/test-intelligence/"
+      ],
+      "pages": [
+        "https://www.qase.io/product/test-intelligence/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Intelligence — Analytics & Reporting | Qase",
+      "sharedHeadings": [
+        "Know if you’re ready to ship before someone asks",
+        "When test data doesn't drive decisions",
+        "Nobody can answer 'are we ready to ship?'",
+        "Quality data is scattered across three tools",
+        "Coverage gaps surface after something breaks",
+        "Automation metrics live in someone's head",
+        "Release readiness is assembled manually",
+        "Decision-makers outside QA are flying blind",
+        "Is the product ready to ship",
+        "What's covered, and what's not",
+        "Get specific answers from your quality data",
+        "SUSE",
+        "Before Qase",
+        "After Qase",
+        "Connected quality data, one view",
+        "Test Intelligence documentation",
+        "Ship quality software faster with Qase",
+        "Sign up for the Qase newsletter"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/product/test-intelligence/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /automated-test-management/, shares 85% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "newsletter-december",
+      "name": "NewsletterDecemberPage",
+      "urlPatterns": [
+        "/newsletter/december-2026/"
+      ],
+      "pages": [
+        "https://www.qase.io/newsletter/december-2026/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Qase newsletter, December 2026 | Qase",
+      "sharedHeadings": [
+        "Everything old is new again (plus a comic)",
+        "Everything old is new again",
+        "Worth your time",
+        "Field notes",
+        "Model Citizen: the AI section",
+        "Career Corner",
+        "Karen Todd",
+        "Jitesh Gosai",
+        "From Qase",
+        "Calendar of events",
+        "Sign up for the Qase newsletter",
+        "Ship quality software faster with Qase"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/december-2026/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "main",
+          "form": "a form: Subscribe",
+          "xpath": "//div[h3[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/december-2026/"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email address",
+            "Enter your email",
+            "email"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "required": true,
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//input[@name='email']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/december-2026/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Subscribe"
+          ],
+          "region": "footer",
+          "form": "a form: Subscribe",
+          "xpath": "//div[div/h2[normalize-space()='Sign up for the Qase newsletter']]//button[normalize-space()='Subscribe']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.qase.io/newsletter/december-2026/"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms/, shares 81% of its layout and 15% of its headings)"
+      }
+    }
+  ],
+  "skipped": [],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "1 link to another site leads nowhere: the page is gone",
+      "where": [
+        {
+          "url": "https://help.qase.io/en/articles/12449284-aiden-what-s-new",
+          "says": "answered 404; linked from /blog/q3-2025-qase-product-updates/",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/q3-2025-qase-product-updates/"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-13",
+      "severity": "minor",
+      "title": "2 images on 1 page have no alt text",
+      "where": [
+        {
+          "url": "https://www.qase.io/",
+          "says": "`<img src=\"/sor-graphic.svg\">`"
+        },
+        {
+          "url": "https://www.qase.io/",
+          "says": "`<img src=\"/ready-graphic.svg\">`"
+        }
+      ],
+      "listed": [
+        "image",
+        "images"
+      ],
+      "why": "A screen reader reads the file name instead, or nothing; search engines lose the words that say what the image shows.",
+      "fix": "Add alt=\"what the image shows\"; for an image that is decoration only, alt=\"\"."
+    },
+    {
+      "code": "SITE-41",
+      "severity": "minor",
+      "title": "1 form field on 1 page has no visible label, only a placeholder",
+      "where": [
+        {
+          "url": "https://www.qase.io/blog/",
+          "says": "`<input type=\"text\">`"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "why": "A screen reader reads the placeholder out, so the field is named; but the placeholder vanishes once typing starts, so a visitor who looks back cannot see what the field was for, and placeholder text is often too faint to read. Accessibility audits flag it.",
+      "fix": "Give each field a visible <label for=\"its id\">; keep the placeholder, if at all, as an example of what to type."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "3 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.qase.io/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)",
+          "ofSite": true
+        },
+        {
+          "url": "https://www.qase.io/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)",
+          "ofSite": true
+        },
+        {
+          "url": "https://www.qase.io/",
+          "says": "no page of the site sends X-Content-Type-Options: nosniff (without it, a browser may guess a file's type from its content)",
+          "ofSite": true
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a script slipped in, the site framed in another to trick a click, a file's type guessed from its content). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Content-Security-Policy."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.qase.io/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Platform"
+      ],
+      "region": "header",
+      "xpath": "//div[div[normalize-space()='LoginBook a demoStart trial']]//button[normalize-space()='Platform']",
+      "stability": "OK",
+      "pages": 62,
+      "seenOn": "https://www.qase.io/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Solutions"
+      ],
+      "region": "header",
+      "xpath": "//div[div[normalize-space()='LoginBook a demoStart trial']]//button[normalize-space()='Solutions']",
+      "stability": "OK",
+      "pages": 62,
+      "seenOn": "https://www.qase.io/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Resources"
+      ],
+      "region": "header",
+      "xpath": "//div[div[normalize-space()='LoginBook a demoStart trial']]//button[normalize-space()='Resources']",
+      "stability": "OK",
+      "pages": 62,
+      "seenOn": "https://www.qase.io/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Subscribe"
+      ],
+      "region": "footer",
+      "form": "a form",
+      "xpath": "//button[normalize-space()='Subscribe']",
+      "stability": "OK",
+      "pages": 34,
+      "seenOn": "https://www.qase.io/"
+    }
+  ]
+}
